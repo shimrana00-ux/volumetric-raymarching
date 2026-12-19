@@ -2,6 +2,8 @@
 
 WebGL SDF metaballs, raymarched per pixel in a fragment shader. There's no mesh anywhere — the scene is a signed distance function (a smooth-min blend of spheres over a ground plane), and every pixel marches a ray through that field until it lands on a surface. Normals, soft shadows, fresnel rim light, and a cheap volumetric glow are all computed in the same shader.
 
+Play: https://shimrana00-ux.github.io/volumetric-raymarching/
+
 ![Volumetric Raymarching Studio demo](demo.svg)
 
 ## Playing with it
